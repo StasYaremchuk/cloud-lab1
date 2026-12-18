@@ -1,0 +1,10 @@
+{
+  "name": "sensor-emulator",
+  "version": "1.0.0",
+  "description": "Emulator of 3 IoT sensors for lab 3",
+  "main": "emulator.js",
+  "scripts": {
+    "start": "node emulator.js",
+    "mock": "node mock-receiver.js"
+  }
+}
